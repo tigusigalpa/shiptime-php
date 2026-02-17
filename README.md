@@ -1,10 +1,13 @@
 # ShipTime PHP/Laravel Client
 
+![ShipTime PHP SDK](https://github.com/user-attachments/assets/71e6d9ed-ab0d-4f4c-b8e4-bf6ec26c017a)
+
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/tigusigalpa/shiptime-php.svg?style=flat-square)](https://packagist.org/packages/tigusigalpa/shiptime-php)
-[![Total Downloads](https://img.shields.io/packagist/dt/tigusigalpa/shiptime-php.svg?style=flat-square)](https://packagist.org/packages/tigusigalpa/shiptime-php)
 [![License](https://img.shields.io/packagist/l/tigusigalpa/shiptime-php.svg?style=flat-square)](https://packagist.org/packages/tigusigalpa/shiptime-php)
 
-A modern, robust, and well-documented PHP/Laravel client library for the [ShipTime REST API](https://restapi.shiptime.com/doc/index.html). Built with modern PHP 8.1+ features including strict typing, enums, and readonly properties.
+A modern, robust, and well-documented PHP/Laravel client library for
+the [ShipTime REST API](https://restapi.shiptime.com/doc/index.html). Built with modern PHP 8.1+ features including
+strict typing, enums, and readonly properties.
 
 ## Features
 
